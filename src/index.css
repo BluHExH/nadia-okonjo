@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: hsl(0, 0%, 6%);
+  --color-foreground: hsl(30, 12%, 94%);
+  --color-primary: hsl(8, 92%, 62%);
+  --color-primary-foreground: hsl(0, 0%, 6%);
+  --color-muted-foreground: hsl(30, 4%, 58%);
+  --color-border: hsl(0, 0%, 16%);
+  --color-card: hsl(0, 0%, 9%);
+  --font-syne: "Syne", sans-serif;
+  --font-inter: "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-inter);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: hsl(8, 92%, 62%);
+  color: hsl(0, 0%, 6%);
+}
+
+.custom-cursor-active {
+  cursor: none;
+}
+
+.custom-cursor-active a,
+.custom-cursor-active button {
+  cursor: none;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (max-width: 768px) {
+  .animate-marquee {
+    animation-duration: 20s;
+  }
+}
