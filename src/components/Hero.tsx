@@ -6,7 +6,7 @@ export function Hero() {
       <motion.p
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-n        transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+        transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
         className="mb-8 text-[11px] font-medium tracking-[0.24em] text-primary uppercase md:mb-12"
       >
         Speaker · Advisor · Writer
